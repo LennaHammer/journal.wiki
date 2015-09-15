@@ -1,0 +1,18 @@
+jhklh
+^^^^^^^^^^^^^^^^
+
+.python.py
+[source,python]
+----
+# i just wrote a comment in python
+# and maybe one more
+----
+
+
+
+heo [$f(x)$]
+
+
+```ruby
+puts 2
+```
